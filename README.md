@@ -1,6 +1,6 @@
 ## Ismail Mohamed
 
-Lead engineer at **ZTech** — healthcare software.
+Full Stack Engineer at **Lodestar** — building scalable, resilient Electronic Medical Record (EMR) platforms for African healthcare systems.
 
 Built and shipped:
 - **VitalFlow HMS** — multi-tenant hospital management system (Go, Angular, Postgres, NATS)
