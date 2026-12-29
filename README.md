@@ -1,6 +1,6 @@
 ## Ismail Mohamed
 
-Founder & lead engineer at **ZTech** — healthcare software.
+Lead engineer at **ZTech** — healthcare software.
 
 Built and shipped:
 - **VitalFlow HMS** — multi-tenant hospital management system (Go, Angular, Postgres, NATS)
